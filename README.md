@@ -15,6 +15,5 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-![Junsoo's GitHub stats](https://github-readme-stats.vercel.app/api?username=ganjanggejang&show_icons=true&theme=gruvbox)
 [![Solved.ac Profile](http://mazassumnida.wtf/api/v2/generate_badge?boj=junsoo2018)](https://solved.ac/junsoo2018/)
 
